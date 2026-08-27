@@ -10,6 +10,10 @@ Ege Cem Kirci, Ayush Mishra, Laurent Vanbever — *NINeS 2026*
 - `data/profiles/`: traffic profiles in Parquet format, named `<index>_traffic_profile.parquet`
 - `data/metadata.csv`: mapping table for each profile
 
+## Data Quality
+
+See [DATA_QUALITY.md](DATA_QUALITY.md) for documented corrections to the dataset.
+
 ## Parquet Schema (`data/profiles/*.parquet`)
 
 Each profile file contains the following columns:
